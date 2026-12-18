@@ -1,15 +1,17 @@
 # Continuidade · nbrk
 
-VistaPro com React, Vite e TypeScript. Confira o README.md e os módulos atuais antes de assumir que a autenticação é simulada.
+## Central IA · PR #1
 
-Base consultada para iniciar o registro: `main` em `abf91e97d6`. Confira revisões posteriores e PRs antes de retomar o trabalho.
+Base de referência: `main` em `abf91e97d6`. Confira os commits posteriores e o estado do PR ao retomar.
 
-## Última passagem
+A base integra controle de acesso com autenticação simulada. O README descreve a simulação com MSW.
 
-- Tarefa registrada — configuração dos atalhos de projeto.
-- Validação sugerida — executar `[ajuda]` e `[status]` nesta branch e conferir o projeto e os 15 comandos.
-- Próxima tarefa funcional — ainda não registrada aqui. Consulte as demandas abertas antes de escolher uma.
+## Próximo passo sugerido
 
-## Modelo para próximas atualizações
+Antes de alterar permissões, validar uma rota permitida e outra negada para perfis distintos. Não tratar a simulação como autenticação de produção.
 
-Data e objetivo • branch ou PR • entregas e decisões • testes e resultados • pendências • próxima ação e critério de aceite.
+## Como retomar
+
+Use `[ajuda]` para consultar os 15 atalhos e `[status]` para comparar este registro com a revisão atual. Consulte o histórico de verificações no [PR de configuração](https://github.com/nandoty865-byte/nbrk/pull/1). Este registro não comprova publicação em produção.
+
+Ao encerrar uma tarefa, acrescente objetivo, data, branch ou PR, decisões, testes, pendências e próximo passo. Não registre dados sensíveis.
